@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html, body, #__next { height: 100%; }
+body { background: #0b0b0d; font-family: Poppins, Inter, sans-serif; }
+
+
+/* subtle focus styles for accessibility */
+:focus { outline: 2px solid rgba(255,123,0,0.25); outline-offset: 2px; }
+
+
+/* small responsive tweaks */
+@media (min-width: 768px) {
+.font-poppins { font-family: 'Poppins', sans-serif; }
+}
